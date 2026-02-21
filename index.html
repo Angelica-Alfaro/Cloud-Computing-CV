@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio profesional - Información personal, formación académica, habilidades técnicas y proyectos">
+  <title>Portafolio Profesional</title>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components/navigation.css">
+  <link rel="stylesheet" href="css/components/personal.css">
+  <link rel="stylesheet" href="css/components/formation.css">
+  <link rel="stylesheet" href="css/components/skills.css">
+  <link rel="stylesheet" href="css/components/projects.css">
+  <link rel="stylesheet" href="css/components/contact.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <noscript>
+    <div class="noscript-warning">
+      Para una mejor experiencia, por favor habilita JavaScript.
+    </div>
+  </noscript>
+
+  <!-- Navigation Component -->
+  <nav class="main-nav" role="navigation" aria-label="Navegación principal">
+    <div class="container">
+      <ul class="nav-list">
+        <li><a href="#personal" class="nav-link">Información Personal</a></li>
+        <li><a href="#formacion" class="nav-link">Formación</a></li>
+        <li><a href="#habilidades" class="nav-link">Habilidades</a></li>
+        <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span class="nav-toggle-icon">☰</span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Personal Information Section -->
+    <section id="personal" class="section section--personal">
+      <div class="container">
+        <div class="personal-content">
+          <img src="images/profile.jpg" 
+               alt="" 
+               class="personal-photo" 
+               onerror="this.src='images/placeholder.jpg'">
+          <div class="personal-info">
+            <h1 class="personal-name">María Angélica Alfaro Fandiño</h1>
+            <p class="personal-title">Ingeniera de Sistemas</p>
+            <p class="personal-summary">
+              Ingeniera de Sistemas de la Universidad Escuela Colombiana de Ingeniería Julio Garavito. Interesada en el desarrollo de software, redes e infraestructura y bases de datos, con conocimientos en automatización de procesos, programación modular y orientada a objetos, metodologías ágiles (SCRUM) y gerencia de proyectos bajo los lineamientos del PMI.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic Formation Section -->
+    <section id="formacion" class="section section--formation">
+      <div class="container">
+        <h2 class="section-title">Formación Académica</h2>
+        <ul class="formation-list">
+          <li class="formation-item">
+            <h3 class="formation-degree">Maestría en Informática</h3>
+            <p class="formation-institution">Escuela Colombiana de Ingeniería Julio Garavito</p>
+            <time class="formation-date" datetime="2026-02">En curso</time>
+            <p class="formation-details">Enfásis en ingeniería de software avanzada.</p>
+          </li>
+          <li class="formation-item">
+            <h3 class="formation-degree">Ingeniería de Sistemas</h3>
+            <p class="formation-institution">Escuela Colombiana de Ingeniería Julio Garavito</p>
+            <time class="formation-date" datetime="2022-09">Septiembre 2022</time>
+          </li>
+          <li class="formation-item">
+            <h3 class="formation-degree">Bachiller Académico</h3>
+            <p class="formation-institution">Colegio Pedagógico Dulce María</p>
+            <time class="formation-date" datetime="2016-12">Diciembre 2016</time>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="habilidades" class="section section--skills">
+      <div class="container">
+        <h2 class="section-title">Habilidades Técnicas</h2>
+        <div class="skills-categories">
+          <div class="skill-category">
+            <h3 class="category-title">Lenguajes de Programación</h3>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <span class="skill-name">Java</span>
+                <div class="skill-level" data-level="5" aria-label="Nivel: 5 de 5">
+                  <div class="skill-level-fill"></div>
+                </div>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">Python</span>
+                <div class="skill-level" data-level="5" aria-label="Nivel: 5 de 5">
+                  <div class="skill-level-fill"></div>
+                </div>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">JavaScript</span>
+                <div class="skill-level" data-level="4" aria-label="Nivel: 4 de 5">
+                  <div class="skill-level-fill"></div>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3 class="category-title">Frameworks</h3>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <span class="skill-name">React</span>
+                <div class="skill-level" data-level="4" aria-label="Nivel: 4 de 5">
+                  <div class="skill-level-fill"></div>
+                </div>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">Angular</span>
+                <div class="skill-level" data-level="4" aria-label="Nivel: 3 de 5">
+                  <div class="skill-level-fill"></div>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3 class="category-title">Herramientas</h3>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <span class="skill-name">Git</span>
+                <div class="skill-level" data-level="5" aria-label="Nivel: 5 de 5">
+                  <div class="skill-level-fill"></div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="proyectos" class="section section--projects">
+      <div class="container">
+        <h2 class="section-title">Proyectos</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <img src="images/donkey.jpg" 
+                 alt="DonkeyPOOB" 
+                 class="project-image">
+            <div class="project-content">
+              <h3 class="project-title">DonkeyPOOB</h3>
+              <p class="project-description">
+                Diseño e implementación de un prototipo del videojuego arcade Donkey Kong con XP.
+              </p>
+              <ul class="project-tech">
+                <li class="tech-tag">Java</li>
+                <li class="tech-tag">POO</li>
+                <li class="tech-tag">MVC</li>
+                <li class="tech-tag">Git</li>
+              </ul>
+              <div class="project-links">
+                <a href="#" class="project-link" target="_blank" rel="noopener">
+                  Demo
+                </a>
+                <a href="#" class="project-link" target="_blank" rel="noopener">
+                  Código
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="images/url.jpg" 
+                 alt="Detección de URLs maliciosas" 
+                 class="project-image">
+            <div class="project-content">
+              <h3 class="project-title">Detección de URLs maliciosas</h3>
+              <p class="project-description">
+                Desarrollo de un modelo de clasificación para la identificación de URLs maliciosas basado en Inteligencia Artificial.
+              </p>
+              <ul class="project-tech">
+                <li class="tech-tag">Python</li>
+                <li class="tech-tag">Pandas</li>
+                <li class="tech-tag">Regex</li>
+              </ul>
+              <div class="project-links">
+                <a href="#" class="project-link" target="_blank" rel="noopener">
+                  Demo
+                </a>
+                <a href="#" class="project-link" target="_blank" rel="noopener">
+                  Código
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="images/web.jpg" 
+                 alt="Aplicación web" 
+                 class="project-image">
+            <div class="project-content">
+              <h3 class="project-title">Aplicación web</h3>
+              <p class="project-description">
+                Aplicación web completa que demuestra habilidades full-stack 
+                y mejores prácticas de desarrollo.
+              </p>
+              <ul class="project-tech">
+                <li class="tech-tag">Python</li>
+                <li class="tech-tag">Django</li>
+                <li class="tech-tag">PostgreSQL</li>
+              </ul>
+              <div class="project-links">
+                <a href="#" class="project-link" target="_blank" rel="noopener">
+                  Demo
+                </a>
+                <a href="#" class="project-link" target="_blank" rel="noopener">
+                  Código
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="section section--contact">
+      <div class="container">
+        <h2 class="section-title">Contacto</h2>
+        <div class="contact-content">
+          <div class="contact-info">
+            <p class="contact-email">
+              <a href="mailto:angelica2802alfaro@gmail.com">angelica2802alfaro@gmail.com</a>
+            </p>
+            <ul class="social-links">
+              <li>
+                <a href="https://www.linkedin.com/in/mar%C3%ADa-ang%C3%A9lica-alfaro-fandi%C3%B1o-202b97205/" 
+                   target="_blank" 
+                   rel="noopener"
+                   aria-label="Perfil de LinkedIn">
+                  LinkedIn
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/Angelica-Alfaro" 
+                   target="_blank" 
+                   rel="noopener"
+                   aria-label="Perfil de GitHub">
+                  GitHub
+                </a>
+              </li>
+            </ul>
+          </div>
+          <form class="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Nombre</label>
+              <input type="text" 
+                     id="name" 
+                     name="name" 
+                     required 
+                     aria-required="true" 
+                     aria-describedby="name-error">
+              <span class="error-message" id="name-error" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" 
+                     id="email" 
+                     name="email" 
+                     required 
+                     aria-required="true" 
+                     aria-describedby="email-error">
+              <span class="error-message" id="email-error" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <label for="message">Mensaje</label>
+              <textarea id="message" 
+                        name="message" 
+                        required 
+                        aria-required="true" 
+                        aria-describedby="message-error"
+                        rows="5"></textarea>
+              <span class="error-message" id="message-error" role="alert"></span>
+            </div>
+            <button type="submit" class="btn btn--primary">Enviar</button>
+          </form>
+          <div class="form-feedback" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Angélica Alfaro - Kiro. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/form-validation.js"></script>
+</body>
+</html>

@@ -1,0 +1,290 @@
+/* Responsive Styles - Mobile First Approach */
+
+/* Mobile styles are the base (< 768px) */
+/* Additional mobile-specific styles */
+
+/* Mobile Navigation */
+@media (max-width: 767px) {
+  .nav-list {
+    position: fixed;
+    top: var(--header-height);
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    background-color: var(--color-background);
+    box-shadow: var(--shadow-lg);
+    padding: var(--spacing-lg);
+    gap: 0;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: max-height var(--transition-slow), opacity var(--transition-base);
+  }
+  
+  .nav-list.active {
+    max-height: 400px;
+    opacity: 1;
+  }
+  
+  .nav-list li {
+    width: 100%;
+    border-bottom: 1px solid var(--color-border);
+  }
+  
+  .nav-list li:last-child {
+    border-bottom: none;
+  }
+  
+  .nav-link {
+    display: block;
+    padding: var(--spacing-md);
+    width: 100%;
+  }
+  
+  .nav-link.active::after {
+    display: none;
+  }
+  
+  .nav-toggle {
+    display: block;
+  }
+  
+  /* Personal Section - Mobile */
+  .personal-photo {
+    width: 150px;
+    height: 150px;
+  }
+  
+  .personal-name {
+    font-size: var(--font-size-3xl);
+  }
+  
+  .personal-title {
+    font-size: var(--font-size-lg);
+  }
+  
+  .personal-summary {
+    font-size: var(--font-size-base);
+  }
+  
+  /* Section Padding - Mobile */
+  .section {
+    padding: var(--spacing-2xl) 0;
+  }
+  
+  .section--personal {
+    padding-top: var(--spacing-3xl);
+    padding-bottom: var(--spacing-3xl);
+  }
+  
+  .section-title {
+    font-size: var(--font-size-2xl);
+    margin-bottom: var(--spacing-xl);
+  }
+  
+  /* Projects Grid - Mobile */
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-xl);
+  }
+  
+  /* Skills Categories - Mobile */
+  .skills-categories {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-xl);
+  }
+  
+  /* Contact Content - Mobile */
+  .contact-content {
+    gap: var(--spacing-2xl);
+  }
+  
+  .contact-form {
+    padding: var(--spacing-lg);
+  }
+}
+
+/* Tablet styles (768px - 1023px) */
+@media (min-width: 768px) {
+  /* Container */
+  .container {
+    padding: 0 var(--spacing-xl);
+  }
+  
+  /* Navigation - Tablet */
+  .nav-list {
+    gap: var(--spacing-md);
+  }
+  
+  /* Personal Section - Tablet */
+  .personal-content {
+    flex-direction: row;
+    text-align: left;
+    align-items: center;
+  }
+  
+  .personal-photo {
+    width: 180px;
+    height: 180px;
+    flex-shrink: 0;
+  }
+  
+  .personal-info {
+    max-width: none;
+  }
+  
+  /* Projects Grid - Tablet */
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  /* Skills Categories - Tablet */
+  .skills-categories {
+    grid-template-columns: 1fr;
+  }
+  
+  /* Contact Content - Tablet */
+  .contact-content {
+    grid-template-columns: 1fr 1.5fr;
+    align-items: start;
+  }
+  
+  .contact-info {
+    text-align: left;
+  }
+  
+  .social-links {
+    justify-content: flex-start;
+  }
+}
+
+/* Desktop styles (>= 1024px) */
+@media (min-width: 1024px) {
+  /* Container */
+  .container {
+    padding: 0 var(--spacing-2xl);
+  }
+  
+  /* Navigation - Desktop */
+  .nav-list {
+    gap: var(--spacing-xl);
+  }
+  
+  /* Section Padding - Desktop */
+  .section {
+    padding: var(--spacing-4xl) 0;
+  }
+  
+  .section--personal {
+    padding-top: calc(var(--spacing-4xl) + var(--spacing-xl));
+    padding-bottom: var(--spacing-4xl);
+  }
+  
+  /* Personal Section - Desktop */
+  .personal-photo {
+    width: 220px;
+    height: 220px;
+  }
+  
+  .personal-name {
+    font-size: var(--font-size-4xl);
+  }
+  
+  .personal-title {
+    font-size: var(--font-size-2xl);
+  }
+  
+  /* Projects Grid - Desktop */
+  .projects-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  /* Skills Categories - Desktop */
+  .skills-categories {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  /* Formation Items - Desktop Hover Enhancement */
+  .formation-item:hover {
+    transform: translateY(-6px);
+  }
+  
+  /* Project Cards - Desktop Hover Enhancement */
+  .project-card:hover {
+    transform: translateY(-10px);
+  }
+}
+
+/* Large Desktop (>= 1280px) */
+@media (min-width: 1280px) {
+  /* Typography enhancements for large screens */
+  .section-title {
+    font-size: var(--font-size-4xl);
+  }
+  
+  /* Personal Section - Large Desktop */
+  .personal-content {
+    gap: var(--spacing-3xl);
+  }
+  
+  .personal-photo {
+    width: 250px;
+    height: 250px;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .main-nav,
+  .nav-toggle,
+  .contact-form,
+  .site-footer {
+    display: none;
+  }
+  
+  main {
+    margin-top: 0;
+  }
+  
+  .section {
+    page-break-inside: avoid;
+    padding: var(--spacing-lg) 0;
+  }
+  
+  .project-card,
+  .formation-item {
+    page-break-inside: avoid;
+  }
+  
+  a {
+    text-decoration: underline;
+  }
+  
+  a[href^="http"]:after {
+    content: " (" attr(href) ")";
+    font-size: var(--font-size-sm);
+  }
+}
+
+/* High Contrast Mode Support */
+@media (prefers-contrast: high) {
+  .nav-link,
+  .btn,
+  input,
+  textarea {
+    border-width: 2px;
+  }
+  
+  .nav-link:focus,
+  .btn:focus,
+  input:focus,
+  textarea:focus {
+    outline-width: 3px;
+  }
+}
+
+/* Dark Mode Support (Optional - for future enhancement) */
+@media (prefers-color-scheme: dark) {
+  /* This can be implemented in the future if needed */
+  /* For now, the portfolio uses a light theme */
+}
